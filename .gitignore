@@ -4,27 +4,27 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-# Kotlin
-.kotlin
-
 # IntelliJ IDEA
 .idea/
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
 *.iml
+*.iws
 *.ipr
+
+# SmartTomcat
+.smarttomcat/
+
+# Java
+*.class
+
+# Kotlin
+.kotlin/
 
 # Eclipse
 .apt_generated
 .classpath
 .factorypath
 .project
-.settings
-
-# Spring Tools Suite
+.settings/
 .springBeans
 .sts4-cache
 
@@ -43,8 +43,5 @@ build/
 # VS Code
 .vscode/
 
-# Mac OS
+# macOS
 .DS_Store
-
-# Help files
-HELP.md
