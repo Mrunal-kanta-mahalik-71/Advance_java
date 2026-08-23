@@ -24,7 +24,7 @@ import java.io.IOException;
 
 
         @Override
-        protected void doGet(HttpServletRequest request,
+        protected void doPost(HttpServletRequest request,
                              HttpServletResponse response)
                 throws ServletException, IOException {
 
@@ -42,13 +42,15 @@ import java.io.IOException;
             String course =
                     request.getParameter("course");
 
-
+        String
+                Password =request.getParameter("Password");
 
             Student student = new Student(
                     name,
                     registrationNumber,
                     email,
-                    course
+                    course,
+                    Password
             );
 
 
@@ -58,9 +60,9 @@ import java.io.IOException;
             System.out.println("Registration number :"+registrationNumber);
             System.out.println("Email :"+email);
             System.out.println("Course :"+course);
-
-
+            System.out.println("Password: " +Password);
 
             studentDao.saveStudent(student);
+            response.sendRedirect("login.html");
         }
     }

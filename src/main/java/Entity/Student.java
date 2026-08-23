@@ -7,17 +7,21 @@ public class Student {
     private String registrationNumber;
     private String email;
     private String course;
+    private String Password;
+
+
 
     public Student() {
     }
 
     public Student(String name, String registrationNumber,
-                   String email, String course) {
+                   String email, String course, String  Password) {
 
         this.name = name;
         this.registrationNumber = registrationNumber;
         this.email = email;
         this.course = course;
+        this.Password=Password;
     }
 
     public int getId() {
@@ -60,15 +64,23 @@ public class Student {
         this.course = course;
     }
 
+    public String getPassword() {
+        return Password;
+    }
+
+    public void setPassword(String password) {
+        Password = password;
+    }
+
     @Override
     public String toString() {
-
         return "Student{" +
-                "id=" + id +
+                "course='" + course + '\'' +
+                ", id=" + id +
                 ", name='" + name + '\'' +
                 ", registrationNumber='" + registrationNumber + '\'' +
                 ", email='" + email + '\'' +
-                ", course='" + course + '\'' +
+                ", Password='" + Password + '\'' +
                 '}';
     }
 }
